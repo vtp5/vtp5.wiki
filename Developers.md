@@ -10,4 +10,4 @@ Nikunj is well-known within the group as the guy who makes things complicated. H
 Ming Yin is the good-looking programmer invited to help code the program (read: to do the complicated stuff the Nikunj can't do). It is said that Ming was born way back when, holding a "Head First Java" book and his first words were "System.out.println("Mama")".
 
 ## Yousuf Mohammed-Ahmed
-The rejected bit of the wiki that will never, ever be completed.
+The charm and face of the company, with his mad programming tekkers and banter he is commonly known as the king (of banter). He is also regularly called  bantersauros Rex due to his reaction to Gautham's jokes.
