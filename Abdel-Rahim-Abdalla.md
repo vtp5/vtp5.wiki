@@ -1,0 +1,1 @@
+Abdel-Rahim Abdalla is the brains behind this project. After seeing his brother struggle with VTP4, Abdel-Rahim decided that it is time that VTP got a new look. In a physics lesson, He told Nikunj the idea and they began thinking of awesome ideas. Later that day, they recruited Yousuf and Ming to help them with the program.
