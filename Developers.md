@@ -11,3 +11,5 @@ Ming Yin is the good-looking programmer invited to help code the program (read: 
 
 ## Yousuf Mohammed-Ahmed
 The charm and face of the company, with his mad programming tekkers and banter he is commonly known as the king (of banter). He is also regularly called  bantersauros Rex due to his reaction to Gautham's jokes.
+
+We have all had clutch moments so youmed ain't special
