@@ -1,1 +1,0 @@
-Nikunj Paliwal is the guy behind setting up the GitHub repo and the starting code. Nikunj is also known for not giving Abdel-Rahim control of the repo even after being ordered to.
