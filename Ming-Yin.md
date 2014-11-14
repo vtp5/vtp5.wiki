@@ -1,1 +1,0 @@
-Ming Yin is one of the two awesome programmers to be recruited by Abdel-Rahim and Nikunj to help them code the program. It is said that Ming was born holding a "Learning Java" book and his first words were "System.out.print".
