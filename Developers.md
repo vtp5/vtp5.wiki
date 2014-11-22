@@ -1,6 +1,6 @@
 ### VTP5 is the brainchild of 4 developers/kids who have no idea what they're doing.
 
-## Yousuf Mohamed-Ahmed
+## Yousuf Mohammed-Ahmed
 The charm and face of the company, with his mad banter, he's commonly known as the (aptly named) Banter King. However, where he excels at good looks and charm. Essentially he is the Steve Jobs/Bill Gates of this company, except with more wit.
 
 ## Abdel-Rahim Abdalla
