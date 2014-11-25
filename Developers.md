@@ -9,7 +9,7 @@ Nikunj is well-known within the group as the guy who makes things complicated. H
 ## Yousuf Mohamed-Ahmed
 The charm and face of the company, with his mad banter, he's commonly known as the (aptly named) Banter King. However, where he excels at good looks and charm, he doesn't fall short at programming "tekkers"* and so his fellow developers would agree that he's a bit of a beast*. Essentially he is the Steve Jobs of this group, in that he appears to be charismatic and a valuable asset, but in fact he is far cooler*. He also seems to think that he's special 'cos he has achieved a 1v5 clutch in a CS:GO **competitive*** game. Yes I know, he is too good to be true. But he is true*.
 
-\**Ah Suuuuuuuuure...*
+\* *Ah Suuuuuuuuure...*
 
 ## Minghua Yin
 Ming Yin is the good-looking *[citation needed]* programmer invited to help code the program (read: to do the complicated stuff that Nikunj can't do). It is said that Ming was born way back when, holding a "Head First Java" book and his first words were "System.out.println("Mama")". Formerly an avid Java fanatic, Ming has recently started realising the errors of his ways after a sudden moment of enlightenment from the Programming Gods and has been desperately trying to learn some of the new, "cool" web and app development technology that will probably one day consign Java to the dustbin of history. Unfortunately, he has not been extremely successful, which is why VTP5 will have to be written in this horrible, archaic, Swing-corrupted programming language.
