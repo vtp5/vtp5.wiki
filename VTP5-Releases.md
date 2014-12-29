@@ -10,5 +10,6 @@ This version includes the following main features that are designed to greatly i
 * The program ignores case and all punctuation when comparing the user's answer with the correct answer(s), eliminating many sources of frustration with VTP4
 * Functionality-increasing action buttons that allow the user to quickly restart a test, save their current progress, and start another test - without any bugs!
 * Helpful table at the end of a test showing the words the user got wrong, and the option to save these words to their own file
+* "Experimental features" - [click here](https://github.com/duckifyz/VTP5/wiki/Help#experimental-features) for more information
 
 At this stage, CSV files and the leaderboard have not been implemented yet.
