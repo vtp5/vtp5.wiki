@@ -9,7 +9,7 @@ We're always trying to come up with ways to improve the user experience and elim
 
 As of the latest version of VTP5 (Alpha Build 0.0.1), the following "experimental features" can be enabled:
 * If the user has only typed part of the answer, or if they have typed too much text, but the answer is still found somewhere in their input, the application prompts the user *once* to check their answer with an "Are you sure?" message.
-* Using an open-source spelling-checking library ([Jazzy](http://jazzy.sourceforge.net/)), the program can detect English spelling mistakes in the user's answer and prompt the user *once* to check their answer with an "Are you sure?" message.
+* Using an open-source spell-checking library ([Jazzy](http://jazzy.sourceforge.net/)), the program can detect English spelling mistakes in the user's answer and prompt the user *once* to check their answer with an "Are you sure?" message.
 
 Here are some "experimental features" which we hope to implement in later versions of VTP5:
 * Use a typo-detection algorithm to detect possible mistakes, and prompt the user to check their answer in these cases.
