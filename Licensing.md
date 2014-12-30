@@ -1,6 +1,6 @@
 VTP5 is licensed under the GNU General Public License (Version 3). A copy of the license can be found [here](http://www.gnu.org/licenses/gpl-3.0.txt). A text file containing the license is found in the source code of this program.
 
-VTP5  Copyright (C) 2014-2015  Abdel-Rahim Abdalla, Minghua Yin, Yousuf Mohamed-Ahmed and Nikunj Paliwal
+VTP5  Copyright (C) 2015  Abdel-Rahim Abdalla, Minghua Yin, Yousuf Mohamed-Ahmed and Nikunj Paliwal
 
 This program comes with ABSOLUTELY NO WARRANTY:
 > 15. Disclaimer of Warranty.
