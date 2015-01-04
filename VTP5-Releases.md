@@ -1,7 +1,7 @@
 This is a page documenting the changes made in each major release of VTP5.
 
 ## Alpha Releases
-### Alpha v0.1.0- "New Year's Release"
+### Alpha v0.1.0 - "New Year's Release"
 **Release date: January 1st 2015**  
 The first ever major release of VTP5, alpha version 0.1.0 was built to impress. The team worked very hard adding a fruitful plethora of features that would make this application and its improvements on VTP4 stand out right from the start. The program has undergone extensive testing and the team hopes that, in its current state, the application does not contain any major bugs.
 
