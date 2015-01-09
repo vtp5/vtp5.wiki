@@ -6,7 +6,7 @@ On this page, you will be able to find out about how everything in the program w
 ## Basics
 
 ### The UI
-When you first launch the ![](http://schneeblog.com/wp-content/uploads/2013/08/blank.jpg)
+When you first launch the ![blank](http://schneeblog.com/wp-content/uploads/2013/08/blank.jpg)
 
 ## "Experimental Features"
 We're always trying to come up with ways to improve the user experience and eliminate sources of frustration with other vocab testing programs. As part of the main VTP5 functionality, all spaces, punctuation and case are ignored when comparing the user's answer with the correct answer(s) - but maybe that doesn't go far enough. We know how annoying it can be when you make an accidental typo or miss out part of the answer (which you knew anyway), immediately destroying your once perfect 100% success rate. 
