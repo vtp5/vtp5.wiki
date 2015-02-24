@@ -20,3 +20,10 @@ For a copy of the source code, please refer to the contact details below.
 
 **Contact details:**
 We are currently using the email address abdelabdalla@gmail.com. Watch this space, as it is likely to change in the near future.
+
+### Jazzy ###
+In VTP5, we use an open-source library called Jazzy, which offers an algorithm to calculate the Levenshtein distance between two words; this is used as a major part of our Typo Detector feature.
+
+We have edited one of the Jazzy files ever so slightly, changing some of the data values relating to the Levenshtein distance algorithm in a properties file. This change is marked in the Jazzy JAR file attached to the VTP5 program.
+
+*Jazzy is licensed under the [GNU Lesser General Public License](https://www.gnu.org/licenses/lgpl.html)*. The original source code can be found [here](http://sourceforge.net/projects/jazzy/?source=typ_redirect).
