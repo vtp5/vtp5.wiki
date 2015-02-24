@@ -15,7 +15,7 @@ IS WITH YOU.  SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF
 ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
 
 This is free software, and you are welcome to redistribute it
-under certain conditions: see the GNU General Public License for more details;
-contact details can be found below.
+under certain conditions: see the GNU General Public License for more details.
+For a copy of the source code, please refer to the contact details below.
 
 **Contact details:**
