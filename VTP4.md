@@ -8,4 +8,4 @@ VTP4 is a program currently used by the Reading School Classics department to he
 * Typo detector to see if you pressed a button by accident
 * Punctuation is ignored (finally)
 * Helpful Information and stats on how the last test went
-* Leaderboard to compare previous results(hint at possible online leaderboard)
+* Leaderboard to compare previous results (hint at possible online leaderboard)
