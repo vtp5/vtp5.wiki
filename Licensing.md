@@ -19,3 +19,4 @@ under certain conditions: see the GNU General Public License for more details.
 For a copy of the source code, please refer to the contact details below.
 
 **Contact details:**
+We are currently using the email address abdelabdalla@gmail.com. Watch this space, as it is likely to change in the near future.
