@@ -26,6 +26,6 @@ In VTP5, we use an open-source library called Jazzy, which offers an algorithm t
 
 We have edited one of the Jazzy files ever so slightly, changing some of the data values relating to the Levenshtein distance algorithm in a properties file. This change is marked in the Jazzy JAR file attached to the VTP5 program.
 
-We have also, on the 28th February 2015, 
+We have also, on the 1st March 2015, deleted all the Jazzy files in the JAR archive contained in the VTP5 program apart from the ones in the "com.swabunga.spell.engine" package, as we did not require any of the other classes.
 
 *Jazzy is licensed under the [GNU Lesser General Public License](https://www.gnu.org/licenses/lgpl-2.1.html) (Version 2.1)*. The original source code can be found [here](http://sourceforge.net/projects/jazzy/?source=typ_redirect).
