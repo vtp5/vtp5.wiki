@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/vtp5/vtp5/master/res/images/vtp.png)
+![](https://vtp5.github.io/images/vtplarge.png)
