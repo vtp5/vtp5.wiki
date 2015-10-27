@@ -1,4 +1,4 @@
-### VTP5 is the brainchild of 4 developers/kids who have no idea what they're doing.
+### VTP5 is the brainchild of 3 developers/kids who have no idea what they're doing.
 
 
 ## Nikunj Paliwal
