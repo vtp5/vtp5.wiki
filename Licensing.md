@@ -1,6 +1,6 @@
 VTP5 is licensed under the GNU General Public License (Version 3). A copy of the license can be found [here](http://www.gnu.org/licenses/gpl-3.0.txt). A text file containing the license is found in the source code of this program.
 
-VTP5  Copyright (C) 2015  Abdel-Rahim Abdalla, Minghua Yin, Yousuf Mohamed-Ahmed and Nikunj Paliwal
+VTP5  Copyright (C) 2015  Minghua Yin, Yousuf Mohamed-Ahmed and Nikunj Paliwal
 
 This program comes with ABSOLUTELY NO WARRANTY:
 > 15. Disclaimer of Warranty.
@@ -19,7 +19,7 @@ under certain conditions: see the GNU General Public License for more details.
 For a copy of the source code, please refer to the contact details below.
 
 **Contact details:**
-We are currently using the email address abdelabdalla@gmail.com. Watch this space, as it is likely to change in the near future.
+We are currently using the email address smartsir123@gmail.com. Watch this space, as it is likely to change in the near future.
 
 ### Jazzy ###
 In VTP5, we use an open-source library called Jazzy, which offers an algorithm to calculate the Levenshtein distance between two words; this is used as a major part of our Typo Detector feature.
