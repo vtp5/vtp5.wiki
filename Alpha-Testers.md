@@ -5,6 +5,7 @@ We'd like to give these alpha-testers special mention for all the help and advic
 * Deasil Waltho;
 * Bovey Zheng;  
 * Seth Peiris;
+* William Chadwick;
 * Luke Meyer;
 * Edward Sale;
 * Samuel Lloyd;
