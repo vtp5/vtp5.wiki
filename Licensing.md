@@ -18,9 +18,6 @@ This is free software, and you are welcome to redistribute it
 under certain conditions: see the GNU General Public License for more details.
 For a copy of the source code, please refer to the contact details below.
 
-**Contact details:**
-We are currently using the email address smartsir123@gmail.com. Watch this space, as it is likely to change in the near future.
-
 ### Jazzy ###
 In VTP5, we use an open-source library called Jazzy, which offers an algorithm to calculate the Levenshtein distance between two words; this is used as a major part of our Typo Detector feature.
 
