@@ -1,4 +1,4 @@
-### VTP5 is the brainchild of 3 developers/kids who have no idea what they're doing.
+### VTP5 is the brainchild of 4 developers/kids who have no idea what they're doing.
 
 ## Yousuf Mohamed-Ahmed
 The charm and face of the group, with his charisma, he's commonly known as the Youmed. However, where he excels at good looks and charm, he doesn't fall short at programming "tekkers" and so his fellow developers would agree that he's a bit of a beast. Essentially he is the Steve Jobs of this group, in that he appears to be charismatic and a valuable asset, but in fact he is far cooler. 
